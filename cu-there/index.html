@@ -604,10 +604,7 @@ function planScreen(){
     <p class="mode-note">${INFO}<span>${S.mode==="split" ? "<b>Ride up with one driver, come home with another.</b>Nothing is booked or charged until both say yes, so you never book a ride up without a ride home." : "<b>One driver takes you up and brings you home.</b>The simplest option when someone's schedule matches yours."}</span></p>
     <fieldset><legend class="sr">Day</legend><div class="days">${days}</div></fieldset>
     <fieldset><legend class="sr">Mountain</legend><div class="mtns">${mtns}</div></fieldset>
-    ${S.flash ? `<div class="notice flash" role="status"><strong>Hold ended</strong><p>${S.flash}</p></div>` : ""}
-    ${finding()}
-    ${S.up||S.down ? `<section class="dayview" aria-label="Your day"><h3>Your day</h3>${ribbon(S.up,S.down,true)}${legend(S.up,S.down)}</section>` : ""}
-    <h3 class="or">Your times<small>Change these and the ways above update.</small></h3>
+    <h3 class="or">Your times<small>Set these, and the answer below updates to match.</small></h3>
     <div class="plan">
       <div class="prow"><span class="lbl"><i class="key up"></i>Leave Boulder</span><span class="stack">
         <fieldset><legend class="sr">Leave Boulder</legend>${seg("upAny", S.upAny?"any":"set", [["any","Any time"],["set","Between"]], "small")}</fieldset>
@@ -618,6 +615,9 @@ function planScreen(){
       <div class="prow"><span class="lbl"><i class="key mtn"></i>Ski for</span><span class="ctl">at least ${picker("minMtn","Ski for at least",skiOpts)}</span></div>
       <div class="prow"><span class="lbl" id="drv-l">Driver</span><fieldset aria-labelledby="drv-l">${seg("driver", S.driver, [["any","Anyone"],["w","Women"],["m","Men"]], "small")}</fieldset></div>
     </div>
+    ${S.flash ? `<div class="notice flash" role="status"><strong>Hold ended</strong><p>${S.flash}</p></div>` : ""}
+    ${finding()}
+    ${S.up||S.down ? `<section class="dayview" aria-label="Your day"><h3>Your day</h3>${ribbon(S.up,S.down,true)}${legend(S.up,S.down)}</section>` : ""}
     <h3 class="or">${S.mode==="split" ? "Or pick each ride yourself<small>Every ride up and home, with why some don't fit your times.</small>" : "All round trips<small>With why some don't fit your times.</small>"}</h3>
     ${S.mode==="split" ? legList("up")+legList("down") : roundList()}
   </div>${summary()}`;
