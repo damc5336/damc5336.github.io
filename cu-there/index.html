@@ -150,6 +150,7 @@ h2[tabindex]:focus{outline:none}
 .finding .combos{display:grid;gap:var(--s1);margin-top:var(--s1);list-style:none;padding:0}
 .or{margin-top:var(--s5);padding-top:var(--s3);border-top:1px solid var(--frost);font-size:17px;font-weight:700}
 .or+.legs{margin-top:var(--s2)}
+.or.first{margin-top:var(--s3);padding-top:0;border-top:0}
 .or small{display:block;font-weight:400;font-size:15px;color:var(--gray)}
 .backby{font-size:14px;color:var(--gray)}
 .flash{margin-top:var(--s3)}
@@ -604,7 +605,7 @@ function planScreen(){
     <p class="mode-note">${INFO}<span>${S.mode==="split" ? "<b>Ride up with one driver, come home with another.</b>Nothing is booked or charged until both say yes, so you never book a ride up without a ride home." : "<b>One driver takes you up and brings you home.</b>The simplest option when someone's schedule matches yours."}</span></p>
     <fieldset><legend class="sr">Day</legend><div class="days">${days}</div></fieldset>
     <fieldset><legend class="sr">Mountain</legend><div class="mtns">${mtns}</div></fieldset>
-    <h3 class="or">Your times<small>Set these, and the answer below updates to match.</small></h3>
+    <h3 class="or first">Your times<small>Set these, and the answer below updates to match.</small></h3>
     <div class="plan">
       <div class="prow"><span class="lbl"><i class="key up"></i>Leave Boulder</span><span class="stack">
         <fieldset><legend class="sr">Leave Boulder</legend>${seg("upAny", S.upAny?"any":"set", [["any","Any time"],["set","Between"]], "small")}</fieldset>
