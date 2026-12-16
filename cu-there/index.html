@@ -62,10 +62,11 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
 .link-btn{margin-top:var(--s2);background:none;border:0;padding:0;color:var(--primary-ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:15px;font-weight:700}
 
 /* ---------- app ---------- */
-.app{background-color:#F7FBFF;background-image:radial-gradient(520px 360px at 100% 0,rgba(0,141,204,.13),rgba(0,141,204,0) 70%),radial-gradient(480px 420px at 0 18%,rgba(255,255,255,.95),rgba(255,255,255,0) 70%),linear-gradient(180deg,#FFFFFF 0,#F3F8FE 420px,var(--icy) 1100px,var(--sky) 100%);display:flex;flex-direction:column;min-height:100vh;position:relative;min-width:0}
+.app{background:var(--white);display:flex;flex-direction:column;min-height:100vh;position:relative;min-width:0}
 @media (min-width:944px){ .app{min-height:720px;border:1px solid rgba(185,207,230,.8);border-radius:16px;overflow:clip;box-shadow:0 1px 2px rgba(16,43,78,.06),0 8px 16px -8px rgba(16,43,78,.12),0 32px 64px -24px rgba(16,43,78,.28)} }
 @media (max-width:943px){ .app{order:-1} .side{order:1} }
-.bar{display:flex;justify-content:space-between;align-items:center;height:56px;padding:0 var(--s3);background:var(--navy);color:var(--white)}
+.bar{display:flex;justify-content:space-between;align-items:flex-start;min-height:120px;padding:18px var(--s3) 0;background:var(--navy) url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20440%2064%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%232A4E7A%22%20d%3D%22M0%2040%20L38%2022%20L64%2034%20L102%208%20L136%2030%20L170%2018%20L206%2036%20L248%2012%20L284%2032%20L318%2020%20L356%2038%20L392%2016%20L440%2030%20V64%20H0Z%22/%3E%3Cpath%20fill%3D%22%235C7FA6%22%20d%3D%22M0%2052%20L44%2036%20L80%2046%20L120%2028%20L160%2046%20L204%2034%20L240%2048%20L286%2030%20L330%2046%20L372%2034%20L410%2046%20L440%2040%20V64%20H0Z%22/%3E%3Cpath%20fill%3D%22%23FFFFFF%22%20d%3D%22M0%2060%20L60%2050%20L118%2058%20L176%2048%20L236%2058%20L300%2050%20L360%2058%20L440%2052%20V64%20H0Z%22/%3E%3C/svg%3E") bottom/100% 64px no-repeat;color:var(--white)}
+.bar .mark{font-size:20px}
 .mark{font-weight:700;font-size:20px;letter-spacing:-0.01em}
 .mark i{font-style:normal;color:#7FCBEE}
 .bar .from{font-size:14px;color:#C9D8EA}
@@ -256,7 +257,7 @@ h2[tabindex]:focus{outline:none}
 @media (prefers-reduced-motion:reduce){.st.wait::before{animation:none}}
 @media (max-width:480px){
   .body{padding:var(--s2) var(--s2) var(--s1)}
-  .bar{padding:0 var(--s2)}
+  .bar{padding:18px var(--s2) 0}
   .days{margin:var(--s2) calc(-1 * var(--s2)) 0;padding:0 var(--s2) var(--s1)}
   .summary{padding:var(--s1) var(--s2) var(--s2)}
   .prow{grid-template-columns:1fr;gap:var(--s1);padding:var(--s2) 0}
